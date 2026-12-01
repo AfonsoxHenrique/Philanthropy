@@ -3,7 +3,7 @@
 $activePage = $activePage ?? "";
 
 $menuItems = [
-    "dashboard"  => ["label" => "Dashboard Overview",  "icon" => "bi-grid",              "link" => "dashboard.php"],
+    "dashboard"  => ["label" => "Dashboard Overview",  "icon" => "bi-grid",              "link" => "index.php"],
     "homepage"   => ["label" => "Homepage Content",    "icon" => "bi-file-earmark-text", "link" => "homepageContent.php"],
     "about"      => ["label" => "About Us",            "icon" => "bi-info-circle",       "link" => "about.php"],
     "gallery"    => ["label" => "Gallery",             "icon" => "bi-images",            "link" => "gallery.php"],

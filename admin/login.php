@@ -4,7 +4,7 @@ require __DIR__ . '/../supabase.php';
 
 // Already logged in? Go straight to the dashboard
 if (!empty($_SESSION["admin_id"])) {
-    header("Location: dashboard.php");
+    header("Location: index.php");
     exit;
 }
 
@@ -64,7 +64,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
             unset($_SESSION["login_attempts"], $_SESSION["lockout_until"], $_SESSION["csrf_token"]);
 
-            header("Location: dashboard.php");
+            header("Location: index.php");
             exit;
         }
 

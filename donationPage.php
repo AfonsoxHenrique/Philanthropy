@@ -89,8 +89,8 @@ $percentFunded = $goalAmount > 0 ? min(100, round(($totalRaised / $goalAmount) *
 // ===== Impact list =====
 $impacts = [
     ["amount" => 10,  "text" => "Buys a sketchbook, colours and a brush set for the creative arts program."],
-    ["amount" => 25,  "text" => "Supplies a warm winter coat for a child in need."],
-    ["amount" => 50,  "text" => "Provides after-school tutoring kits and maths app licences for five students."],
+    ["amount" => 25,  "text" => "Helps with textbook supplies"],
+    ["amount" => 50,  "text" => "Provides after-school tutoring kits and learning app licences."],
     ["amount" => 100, "text" => "Funds healthy fruit and lunch top-ups for a whole primary class."]
 ];
 

@@ -90,7 +90,7 @@ if ($result["code"] === 200 && is_array($result["data"])) {
             <h2 class="mb-3">Still have some unanswered questions?</h2>
             <p class="mx-auto mb-4">Our team is happy to help with anything not covered here.
                 Send us a message and we'll reply within 24 hours.</p>
-            <a href="contact.php" class="btn btn-send px-4">Contact Our Team</a>
+            <a href="contacts.php" class="btn btn-send px-4">Contact Our Team</a>
         </div>
     </section>
 

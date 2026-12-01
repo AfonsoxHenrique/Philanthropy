@@ -116,7 +116,7 @@ $firstName = explode(" ", $adminName)[0];
                         </div>
                     </div>
                 </div>
-
+                <!-- Will be added in the future
                 <div class="col-sm-6 col-xl-3">
                     <div class="card stat-card h-100">
                         <div class="card-body">
@@ -133,8 +133,6 @@ $firstName = explode(" ", $adminName)[0];
                         </div>
                     </div>
                 </div>
-
-               <!-- Will be added later  
                 
                <div class="col-sm-6 col-xl-3">
                     <div class="card stat-card h-100">

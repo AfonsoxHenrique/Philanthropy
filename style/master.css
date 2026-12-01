@@ -6,9 +6,95 @@ body {
     color: rgb(14, 13, 13);
 }
 
+/* Navigation Bar */
+.custom-navbar {
+    padding: 15px clamp(0px, 8vw, 120px);
+    transition: background 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.custom-navbar.scrolled {
+    background: #faf9f9;
+}
+
+.navBarLogo {
+    width: auto;
+    height: 70px;
+}
+
+.nav-link {
+    position: relative;
+    color: #2D5A43 !important;
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #d97706 !important;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0%;
+    height: 2px;
+    background-color: #d97706;
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+/* Donate button */
+.donate-btn {
+    background-color: #2d5a43;
+    color: #fff;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 14px 32px;
+    border: none;
+    border-radius: 12px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.donate-btn:hover {
+    background-color: #234736;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.donate-btn:active {
+    background-color: #1c3a2c;
+    color: #fff;
+}
+
+.navbar .donate-btn {
+    padding: 8px 20px;
+    font-size: 1rem;
+}
+
+/* Phones and tablets */
+@media (max-width: 991.98px) {
+    .navBarLogo {
+        height: 52px;
+    }
+
+    /* Solid background so the open menu is readable over the page */
+    .custom-navbar {
+        background: #faf9f9;
+    }
+}
+
 /*Section Spacing*/
 .homeSec {
-    padding: 60px 120px 25px;
+    padding: 60px clamp(16px, 8vw, 120px) 25px;
 }
 
 /*Fundraising Progress*/
@@ -1231,6 +1317,95 @@ a.contact-value:hover {
     width: 10%;
 }
 
+.site-footer {
+    background-color: #1f3d2b;
+    color: #fff;
+    padding: 30px clamp(0px, 8vw, 120px) 20px;
+}
+
+.footer-text {
+    max-width: 340px;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin-bottom: 1.25rem;
+}
+
+/* Social circles */
+.social-icon {
+    width: 33px;
+    height: 33px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #2d5a43;
+    color: #fff;
+    border-radius: 50%;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icon:hover {
+    background-color: #e07b00;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* Column headings */
+.footer-heading {
+    color: #e07b00;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+/* Contact list */
+.footer-contact li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.9rem;
+    margin-bottom: 0.6rem;
+}
+
+.footer-contact i {
+    color: #e07b00;
+}
+
+/* Quick links */
+.footer-links li {
+    margin-bottom: 0.85rem;
+}
+
+.footer-links a,
+.footer-bottom a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover,
+.footer-bottom a:hover {
+    color: #e07b00;
+}
+
+/* Divider + bottom row */
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    margin-top: 2rem;
+    padding-top: 2rem;
+}
+
+.footer-bottom small {
+    font-size: 0.8rem;
+}
+
+.footerLogo {
+    width: 100px;
+    height: auto;
+}
+
 @media (max-width: 991.98px) {
     .lightbox-img {
         max-height: 70vh;
@@ -1245,7 +1420,7 @@ a.contact-value:hover {
 
 /* ---------- Mobile ---------- */
 @media (max-width: 991px) {
-    #homeHero {
+    #hero {
         padding: 60px 20px;
         min-height: 420px;
     }
