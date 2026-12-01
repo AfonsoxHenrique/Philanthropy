@@ -10,6 +10,7 @@ $menuItems = [
     "faqs"       => ["label" => "FAQs Management",     "icon" => "bi-question-circle",   "link" => "faqs.php"],
     "donations"  => ["label" => "Donations Ledger",    "icon" => "bi-currency-dollar",   "link" => "donations.php"],
     "terms" => ["label" => "Terms of Use", "icon" => "bi-file-text", "link" => "terms.php"],
+    "contacts" => ["label" => "Contact Messages", "icon" => "bi-envelope", "link" => "contacts.php"],
     // "volunteers" => ["label" => "Volunteer Stewards",  "icon" => "bi-people",            "link" => "volunteers.php"],
     "settings"   => ["label" => "Settings",            "icon" => "bi-gear",              "link" => "settings.php"]
 ];
